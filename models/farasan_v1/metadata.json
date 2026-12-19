@@ -1,0 +1,26 @@
+{
+    "model_version": "V1.1",
+    "study_area": "Farasan Islands",
+    "model_type": "RandomForestClassifier",
+    "features": [
+        "B2",
+        "B3",
+        "B4",
+        "B8",
+        "B11",
+        "B12",
+        "NDVI",
+        "NDMI"
+    ],
+    "n_estimators": 200,
+    "training_samples": 12,
+    "testing_samples": 5,
+    "test_accuracy": 1.0,
+    "prediction_stability": 95.0,
+    "resolution_m": 20,
+    "crs": "EPSG:32637",
+    "ndvi_threshold": 0.2,
+    "mndwi_threshold": 0.0,
+    "status": "Educational Prototype",
+    "scientifically_validated": false
+}

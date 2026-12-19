@@ -1,0 +1,5 @@
+Scenario,Same_Valid_Mask,Max_Absolute_Error,Passed
+S1_Warming,True,7.62939453125e-06,True
+S2_Salinity,True,7.62939453125e-06,True
+S3_Climate,True,7.62939453125e-06,True
+S4_Combined,True,7.62939453125e-06,True

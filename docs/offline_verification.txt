@@ -1,0 +1,7 @@
+   Scenario   Factor  High_km2  Change_pct
+S0_Baseline 1.000000  142.2324    0.000000
+ S1_Warming 0.886920  104.4144  -26.588878
+S2_Salinity 0.923116  117.3555  -17.490319
+ S3_Climate 0.913931  114.1758  -19.725885
+S4_Combined 0.748264   47.3841  -66.685439
+PASS: scenario grids, masks and numerical values.

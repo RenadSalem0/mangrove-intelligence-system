@@ -1,0 +1,7 @@
+streamlit
+numpy
+pandas
+rasterio
+plotly
+folium
+streamlit-folium

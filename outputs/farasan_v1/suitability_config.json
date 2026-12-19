@@ -1,0 +1,14 @@
+{
+    "Model": "Spatial Suitability V1.0",
+    "Weights": {
+        "Elevation": 0.4,
+        "Slope": 0.2,
+        "Distance": 0.4
+    },
+    "Resolution_m": 30,
+    "CRS": "EPSG:32637",
+    "Maximum_Elevation_m": 10,
+    "Maximum_Slope_deg": 10,
+    "Maximum_Distance_m": 1000,
+    "Status": "Educational uncalibrated model"
+}

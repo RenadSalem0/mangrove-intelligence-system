@@ -1,0 +1,5 @@
+# Publication checklist
+
+This package is a deployment candidate, not a declaration that redistribution rights have been cleared. Review the terms and required attribution for each upstream dataset (especially Copernicus Marine, Global Mangrove Watch, and ESA WorldCover) and derived layers/tables before public upload. No blanket license has been assigned. Keep the repository private until this review is complete if needed. Basemap tiles are fetched at runtime and not bundled.
+
+Notebook outputs and metadata were stripped for privacy; selected original numerical plots were exported separately. The Earth Engine project identifier was replaced and the export task manifest omitted. Review remaining notebook source, CSV coordinates and model metadata before publishing. The original notebook and Drive package remain unchanged. Raw marine data and original boundary files are not included. Full historical pipeline reproduction requires those external inputs. The dashboard code was preserved; offline calculations were tested, but a live Streamlit session and hosted deployment have not been tested in this packaging environment.

@@ -1,0 +1,10 @@
+Layer,File,Size_MB,Status
+baseline_suitability,baseline_suitability.tif,2.31,COPIED
+elevation,elevation.tif,2.5,COPIED
+slope,slope.tif,3.6,COPIED
+distance_to_water,distance_to_water.tif,4.03,COPIED
+scenario_warming,scenario_warming.tif,2.34,COPIED
+scenario_salinity,scenario_salinity.tif,2.34,COPIED
+scenario_climate,scenario_climate.tif,2.34,COPIED
+scenario_combined,scenario_combined.tif,2.34,COPIED
+suitability_decline,suitability_decline.tif,2.34,COPIED

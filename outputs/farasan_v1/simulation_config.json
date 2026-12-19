@@ -1,0 +1,43 @@
+{
+    "Model": "Environmental Simulation V1.0",
+    "Baseline_Year": 2025,
+    "Sensitivity": {
+        "Temperature": 0.06,
+        "Salinity": 0.04,
+        "Rainfall": 0.2,
+        "Evaporation": 0.15
+    },
+    "Scenarios": {
+        "S0_Baseline": {
+            "dSST": 0,
+            "dSalinity": 0,
+            "Rainfall_pct": 0,
+            "Evaporation_pct": 0
+        },
+        "S1_Warming": {
+            "dSST": 2,
+            "dSalinity": 0,
+            "Rainfall_pct": 0,
+            "Evaporation_pct": 0
+        },
+        "S2_Salinity": {
+            "dSST": 0,
+            "dSalinity": 2,
+            "Rainfall_pct": 0,
+            "Evaporation_pct": 0
+        },
+        "S3_Climate": {
+            "dSST": 0,
+            "dSalinity": 0,
+            "Rainfall_pct": -30,
+            "Evaporation_pct": 20
+        },
+        "S4_Combined": {
+            "dSST": 2,
+            "dSalinity": 2,
+            "Rainfall_pct": -30,
+            "Evaporation_pct": 20
+        }
+    },
+    "Status": "Educational uncalibrated simulation"
+}
